@@ -7,6 +7,7 @@
   <project path="device/sony/sm8550-common" name="quantivoinc/android_device_sony_sm8550-common" remote="private" revision="lineage-24.0" />
   <project path="kernel/sony/sm8550" name="quantivoinc/android_kernel_sony_sm8550" remote="private" revision="lineage-24.0" />
   <project path="kernel/sony/sm8550-devicetrees" name="quantivoinc/android_kernel_sony_sm8550-devicetrees" remote="private" revision="lineage-24.0" />
+  <project path="hardware/quantivo" name="quantivoinc/android_hardware_quantivo" remote="private" revision="lineage-24.0" />
 
   <!-- Proprietary blobs, unmodified from TheMuppets -->
   <project path="vendor/sony/pdx234" name="TheMuppets/proprietary_vendor_sony_pdx234" remote="github" revision="lineage-24.0" />
