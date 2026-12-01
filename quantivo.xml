@@ -1,14 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <!-- Quantivo forks carrying commits on top of LineageOS lineage-24.0.
-       "private" remote = ssh://git@github.com (from default.xml). -->
+       "private" remote = ssh://git@github.com (from default.xml).
+       Unmodified LineageOS dependencies are left to breakfast, which adds
+       them to roomservice.xml and skips every path defined here. -->
+
+  <remove-project name="LineageOS/android_frameworks_base" />
+  <project path="frameworks/base" name="quantivoinc/android_frameworks_base" remote="private" revision="lineage-24.0" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
 
   <project path="device/sony/pdx234" name="quantivoinc/android_device_sony_pdx234" remote="private" revision="lineage-24.0" />
-  <project path="device/sony/sm8550-common" name="quantivoinc/android_device_sony_sm8550-common" remote="private" revision="lineage-24.0" />
   <project path="kernel/sony/sm8550" name="quantivoinc/android_kernel_sony_sm8550" remote="private" revision="lineage-24.0" />
-  <project path="kernel/sony/sm8550-devicetrees" name="quantivoinc/android_kernel_sony_sm8550-devicetrees" remote="private" revision="lineage-24.0" />
+
+  <!-- Quantivo's own shared accessory support -->
   <project path="hardware/quantivo" name="quantivoinc/android_hardware_quantivo" remote="private" revision="lineage-24.0" />
 
   <!-- Proprietary blobs, unmodified from TheMuppets -->
   <project path="vendor/sony/pdx234" name="TheMuppets/proprietary_vendor_sony_pdx234" remote="github" revision="lineage-24.0" />
+  <project path="vendor/sony/sm8550-common" name="TheMuppets/proprietary_vendor_sony_sm8550-common" remote="github" revision="lineage-24.0" />
 </manifest>
